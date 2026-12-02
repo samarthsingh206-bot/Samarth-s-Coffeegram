@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full Menu &amp; Prices — Coffeegram Café | Janakpuri, New Delhi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header" id="site-header">
+        <div class="container navbar">
+            <a class="brand-link" href="index.html">
+                <img class="brand-logo" src="images/logo.png" alt="Coffeegram">
+            </a>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle-btn" type="button" aria-pressed="false">Dark Roast</button>
+                <button class="menu-toggle" id="menu-toggle-btn" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+            </div>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a class="active" href="menu.html">Menu</a></li>
+                <li><a href="merchandise.html">Merchandise</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">Verified Café Menu &amp; ₹ Prices</span>
+                <h1>Explore the Coffeegram Menu</h1>
+                <p class="lead-text">Search by dish or ingredient, or filter by category. All items and prices match Coffeegram’s menu.</p>
+            </div>
+
+            <!-- Interactive Filter & Search Controls -->
+            <div class="menu-controls">
+                <div class="search-row">
+                    <input class="search-input" id="menu-search-input" type="text" placeholder="Search espresso, matcha, pizza, momo, waffle...">
+                    <button class="btn btn-primary" id="menu-search-btn" type="button">Search</button>
+                    <button class="btn btn-outline" id="menu-reset-btn" type="button">Reset</button>
+                </div>
+
+                <div class="filter-bar" id="menu-filter-bar">
+                    <button class="filter-btn active" type="button" data-category="all">All Categories</button>
+                    <button class="filter-btn" type="button" data-category="bestsellers">Best Sellers</button>
+                    <button class="filter-btn" type="button" data-category="beverages">Beverages</button>
+                    <button class="filter-btn" type="button" data-category="matcha">Matcha</button>
+                    <button class="filter-btn" type="button" data-category="continental">Continental</button>
+                    <button class="filter-btn" type="button" data-category="chinese">Chinese</button>
+                    <button class="filter-btn" type="button" data-category="healthy">Healthy Options</button>
+                    <button class="filter-btn" type="button" data-category="desserts">Desserts</button>
+                </div>
+
+                <p class="menu-status" id="menu-status-text">Showing all menu items</p>
+            </div>
+
+            <!-- 1. Best Sellers -->
+            <section class="menu-category-block" id="bestsellers">
+                <h2>Best Sellers</h2>
+                <div class="grid-3">
+                    <article class="menu-card" data-category="bestsellers">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Hazelnut Frappe</h3>
+                                <span class="price-tag">₹245</span>
+                            </div>
+                            <p>Nutty creamy coffee blend with espresso, cow milk, hazelnut, and ice cream.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-veg">Veg</span></div>
+                    </article>
+
+                    <article class="menu-card" data-category="bestsellers">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Vietnamese Coffee</h3>
+                                <span class="price-tag">₹245</span>
+                            </div>
+                            <p>Strong espresso served cold with condensed milk over ice.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-veg">Veg</span></div>
+                    </article>
+
+                    <article class="menu-card" data-category="bestsellers">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Nutty Chocolate Shake</h3>
+                                <span class="price-tag">₹255</span>
+                            </div>
+                            <p>Espresso, cow milk, mix nuts, dark cacao, and ice cream.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-veg">Veg</span></div>
+                    </article>
+
+                    <article class="menu-card" data-category="bestsellers">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>FarmOut Pizza</h3>
+                                <span class="price-tag">₹460 / ₹570</span>
+                            </div>
+                            <p>Caramelized onion, sundried tomatoes, capsicum, mushroom, tomato sauce &amp; fresh mozzarella.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-veg">Veg</span></div>
+                    </article>
+
+                    <article class="menu-card" data-category="bestsellers">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Pepperoni Pizza</h3>
+                                <span class="price-tag">₹520 / ₹650</span>
+                            </div>
+                            <p>Classic pepperoni and basil over homemade tomato sauce and fresh mozzarella.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-nonveg">Non-Veg</span></div>
+                    </article>
+
+                    <article class="menu-card" data-category="bestsellers">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Penne Mixed Sauce Pasta</h3>
+                                <span class="price-tag">₹360</span>
+                            </div>
+                            <p>Penne tossed with creamy mixed sauce, grilled vegetables, and parmesan cheese.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-veg">Veg</span></div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- 2. Beverages -->
+            <section class="menu-category-block" id="beverages">
+                <h2>Beverages — Coffee, Teas, Shakes &amp; Mojitos</h2>
+                <div class="grid-3">
+                    <article class="menu-card" data-category="beverages">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Tiramisu Latte</h3>
+                                <span class="price-tag">₹240 / ₹210</span>
+                            </div>
+                            <p>Tiramisu, milk, espresso, and vanilla (Major / Minor).</p>
+                        </div>
+                        <div class="badge-row">
+                            <span class="badge badge-new">New</span>
+                            <span class="badge badge-veg">Veg</span>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="beverages">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Honey Cinnamon Latte</h3>
+                                <span class="price-tag">₹240 / ₹210</span>
+                            </div>
+                            <p>Honey, cinnamon, espresso, and thin frothed milk (Major / Minor).</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-veg">Veg</span></div>
+                    </article>
+
+                    <article class="menu-card" data-category="beverages">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Hazelnut Cappuccino</h3>
+                                <span class="price-tag">₹240 / ₹210</span>
+                            </div>
+                            <p>Hazelnut, espresso, and thin frothed milk (Major / Minor).</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-veg">Veg</span></div>
+                    </article>
+
+                    <article class="menu-card" data-category="beverages">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Double Espresso</h3>
+                                <span class="price-tag">₹190</span>
+                            </div>
+                            <p>60ml concentrated shot of freshly pulled espresso.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-veg">Veg</span></div>
+                    </article>
+
+                    <article class="menu-card" data-category="beverages">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Pour Over / Iced V60</h3>
+                                <span class="price-tag">₹220</span>
+                            </div>
+                            <p>Delicate and complex manual filter black coffee, hot or over ice.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-veg">Veg</span></div>
+                    </article>
+
+                    <article class="menu-card" data-category="beverages">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Espresso Tonic</h3>
+                                <span class="price-tag">₹245</span>
+                            </div>
+                            <p>Espresso poured over crisp tonic water, served hot or cold.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-veg">Veg</span></div>
+                    </article>
+
+                    <article class="menu-card" data-category="beverages">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Coffeegram Signature Hot Chocolate</h3>
+                                <span class="price-tag">₹250</span>
+                            </div>
+                            <p>Rich cacao blended with mascarpone and textured milk.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-veg">Veg</span></div>
+                    </article>
+
+                    <article class="menu-card" data-category="beverages">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Kashmiri Kahwa / Yoga Herbal Tea</h3>
+                                <span class="price-tag">₹210</span>
+                            </div>
+                            <p>Kahwa with almond flakes &amp; rose petals, or camomile-rose-rosemary blend.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-veg">Veg</span></div>
+                    </article>
+
+                    <article class="menu-card" data-category="beverages">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Traditional Milk Tea</h3>
+                                <span class="price-tag">₹120</span>
+                            </div>
+                            <p>Freshly ground ginger, herbs, and spices served with an almond biscotti.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-veg">Veg</span></div>
+                    </article>
+
+                    <article class="menu-card" data-category="beverages">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Biscoff Crown Thick Shake</h3>
+                                <span class="price-tag">₹260</span>
+                            </div>
+                            <p>Extra-thick Biscoff shake crowned with crumbled Biscoff cookie.</p>
+                        </div>
+                        <div class="badge-row">
+                            <span class="badge badge-new">New</span>
+                            <span class="badge badge-veg">Veg</span>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="beverages">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>K.O. Thick Shake</h3>
+                                <span class="price-tag">₹240</span>
+                            </div>
+                            <p>Kit Kat chocolate sticks blended with Oreo biscuits, milk, and ice.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-veg">Veg</span></div>
+                    </article>
+
+                    <article class="menu-card" data-category="beverages">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Sunrise / Jamun Mojito</h3>
+                                <span class="price-tag">₹250 / ₹210</span>
+                            </div>
+                            <p>Crushed fruit, fresh mint leaves, lemon, sparkling water, and ice.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-veg">Veg</span></div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- 3. Matcha -->
+            <section class="menu-category-block" id="matcha">
+                <h2>Matcha Bar</h2>
+                <div class="grid-4">
+                    <article class="menu-card" data-category="matcha">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Strawberry Matcha</h3>
+                                <span class="price-tag">₹300</span>
+                            </div>
+                            <p>Fresh strawberry blended with premium ceremonial matcha.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-veg">Veg</span></div>
+                    </article>
+
+                    <article class="menu-card" data-category="matcha">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Mango Matcha</h3>
+                                <span class="price-tag">₹300</span>
+                            </div>
+                            <p>Tropical mango fusion with smooth creamy ceremonial matcha.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-veg">Veg</span></div>
+                    </article>
+
+                    <article class="menu-card" data-category="matcha">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Iced Matcha Latte</h3>
+                                <span class="price-tag">₹275</span>
+                            </div>
+                            <p>Chilled ceremonial matcha latte served over ice.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-veg">Veg</span></div>
+                    </article>
+
+                    <article class="menu-card" data-category="matcha">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Hot Matcha Latte</h3>
+                                <span class="price-tag">₹275</span>
+                            </div>
+                            <p>Warm whisked matcha with silky textured milk.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-veg">Veg</span></div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Structured Size & Add-Ons Table (Module 3.17) -->
+            <section class="menu-category-block">
+                <h2>Coffee Size Guide &amp; Beverage Add-Ons</h2>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Item / Option</th>
+                                <th>Details</th>
+                                <th>Major Size</th>
+                                <th>Minor / Standard</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Signature Flavored Lattes &amp; Mochas</td>
+                                <td>Tiramisu, Honey Cinnamon, Hazelnut, Vanilla, Mocha</td>
+                                <td>₹240</td>
+                                <td>₹210</td>
+                            </tr>
+                            <tr>
+                                <td>Classic Espresso Coffees</td>
+                                <td>Americano, Cappuccino, Flat White, Latte</td>
+                                <td>₹230</td>
+                                <td>₹190</td>
+                            </tr>
+                            <tr>
+                                <td>Almond / Soy / Oat Milk (Cold)</td>
+                                <td>Plant-based cold beverage milk alternative</td>
+                                <td colspan="2">₹100</td>
+                            </tr>
+                            <tr>
+                                <td>Almond / Soy / Oat Milk (Hot)</td>
+                                <td>Plant-based hot beverage milk alternative</td>
+                                <td colspan="2">₹70</td>
+                            </tr>
+                            <tr>
+                                <td>Ice Cream Scoop / Whipped Cream</td>
+                                <td>Extra creamy add-on topping</td>
+                                <td colspan="2">₹50 each</td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td colspan="4">All prices are listed in Indian Rupees (₹). Ask in-café for Half &amp; Half pizza pairings.</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+            </section>
+
+            <!-- 4. Continental Food -->
+            <section class="menu-category-block" id="continental">
+                <h2>Food Continental — Pizzas, Pastas, Burgers &amp; Small Bites</h2>
+                <div class="grid-3">
+                    <article class="menu-card" data-category="continental">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Margherita Pizza (9" / 12")</h3>
+                                <span class="price-tag">₹350 / ₹430</span>
+                            </div>
+                            <p>Homemade tomato sauce, fresh basil, mozzarella, and bocconcini cheese with olive oil.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-veg">Veg</span></div>
+                    </article>
+
+                    <article class="menu-card" data-category="continental">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Cheesy Paneer Pizza (9" / 12")</h3>
+                                <span class="price-tag">₹460 / ₹570</span>
+                            </div>
+                            <p>Paneer cubes, crisp onions, capsicum, spicy red paprika, tomato sauce &amp; mozzarella.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-veg">Veg</span></div>
+                    </article>
+
+                    <article class="menu-card" data-category="continental">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>All Chicken Pizza (9" / 12")</h3>
+                                <span class="price-tag">₹550 / ₹690</span>
+                            </div>
+                            <p>Loaded with smoked chicken, pepper chicken, peri peri chicken, basil &amp; mozzarella.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-nonveg">Non-Veg</span></div>
+                    </article>
+
+                    <article class="menu-card" data-category="continental">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Spicy Arrabiata Penne</h3>
+                                <span class="price-tag">₹360</span>
+                            </div>
+                            <p>Homemade tomato sauce, roasted garlic, olives, dried chillies, basil &amp; parmesan.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-veg">Veg</span></div>
+                    </article>
+
+                    <article class="menu-card" data-category="continental">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Spaghetti Aglio Olio</h3>
+                                <span class="price-tag">₹360</span>
+                            </div>
+                            <p>Lots of garlic, fresh ginger, zucchini, broccoli, and bread.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-veg">Veg</span></div>
+                    </article>
+
+                    <article class="menu-card" data-category="continental">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Sydney Chicken Burger</h3>
+                                <span class="price-tag">₹310</span>
+                            </div>
+                            <p>Crispy chicken breast, cheddar cheese, cashew, jalapeno, peri peri sauce &amp; fries.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-nonveg">Non-Veg</span></div>
+                    </article>
+
+                    <article class="menu-card" data-category="continental">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Firecracker Veggie Burger</h3>
+                                <span class="price-tag">₹280</span>
+                            </div>
+                            <p>Spicy herb potato &amp; bell pepper patty, caramelized onions, double cheddar &amp; fries.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-veg">Veg</span></div>
+                    </article>
+
+                    <article class="menu-card" data-category="continental">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Loaded French Fries</h3>
+                                <span class="price-tag">₹240</span>
+                            </div>
+                            <p>Crispy fries fried in olive oil, loaded with mint, mayo, and chipotle.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-veg">Veg</span></div>
+                    </article>
+
+                    <article class="menu-card" data-category="continental">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Paneer Delight Burrito Wrap</h3>
+                                <span class="price-tag">₹270</span>
+                            </div>
+                            <p>Cottage cheese, bell peppers, onions, tomatoes, pesto, and mozzarella cheese.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-veg">Veg</span></div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- 5. Chinese Cuisine -->
+            <section class="menu-category-block" id="chinese">
+                <h2>Chinese Cuisine — Noodles, Momos &amp; Dishes</h2>
+                <div class="grid-3">
+                    <article class="menu-card" data-category="chinese">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Hakka / Chili Garlic Noodles</h3>
+                                <span class="price-tag">₹210 / ₹250</span>
+                            </div>
+                            <p>Wok-tossed noodles available in Veg (₹210) or Non-Veg (₹250).</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-veg">Veg / Non-Veg</span></div>
+                    </article>
+
+                    <article class="menu-card" data-category="chinese">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Veg Momo (Steamed / Fried / Crunchy)</h3>
+                                <span class="price-tag">₹200 / ₹210 / ₹240</span>
+                            </div>
+                            <p>Fresh vegetable dumplings prepared steamed, golden fried, or crunchy.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-veg">Veg</span></div>
+                    </article>
+
+                    <article class="menu-card" data-category="chinese">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Chicken Momo (Steamed / Fried / Crunchy)</h3>
+                                <span class="price-tag">₹265 / ₹275 / ₹300</span>
+                            </div>
+                            <p>Juicy spiced chicken momos in your choice of three styles.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-nonveg">Non-Veg</span></div>
+                    </article>
+
+                    <article class="menu-card" data-category="chinese">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Chinese Bhel</h3>
+                                <span class="price-tag">₹210</span>
+                            </div>
+                            <p>Crispy noodles tossed with veggies and spicy tangy sauces.</p>
+                        </div>
+                        <div class="badge-row">
+                            <span class="badge badge-new">New</span>
+                            <span class="badge badge-veg">Veg</span>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="chinese">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Chilli Paneer (Dry / Gravy)</h3>
+                                <span class="price-tag">₹260 / ₹280</span>
+                            </div>
+                            <p>Wok-tossed cottage cheese with peppers and spicy soy chilli glaze.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-veg">Veg</span></div>
+                    </article>
+
+                    <article class="menu-card" data-category="chinese">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Honey Chilli Potato</h3>
+                                <span class="price-tag">₹230</span>
+                            </div>
+                            <p>Crispy golden potato strips tossed in sweet and spicy honey chilli sauce.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-veg">Veg</span></div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- 6. Healthy Options -->
+            <section class="menu-category-block" id="healthy">
+                <h2>Healthy Options — Smoothies, Salads &amp; Avocado</h2>
+                <div class="grid-3">
+                    <article class="menu-card" data-category="healthy">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Smashed Avocado Toast</h3>
+                                <span class="price-tag">₹430</span>
+                            </div>
+                            <p>Twin multigrain bread slices with smashed avocado, feta cheese &amp; rocket salad.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-veg">Veg</span></div>
+                    </article>
+
+                    <article class="menu-card" data-category="healthy">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Super Food Bowl</h3>
+                                <span class="price-tag">₹430</span>
+                            </div>
+                            <p>Crispy falafel, avocado, rocket leaf, beetroot, couscous bed, carrot &amp; hummus.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-veg">Veg</span></div>
+                    </article>
+
+                    <article class="menu-card" data-category="healthy">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Avocado &amp; Orange Salad</h3>
+                                <span class="price-tag">₹430</span>
+                            </div>
+                            <p>Ripe avocado, lemon EVOO dressing, rocket leaves, and fresh orange slices.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-veg">Veg</span></div>
+                    </article>
+
+                    <article class="menu-card" data-category="healthy">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Sesame Chicken Salad</h3>
+                                <span class="price-tag">₹375</span>
+                            </div>
+                            <p>Grilled chicken, sesame, roasted almonds, and balsamic dressing.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-nonveg">Non-Veg</span></div>
+                    </article>
+
+                    <article class="menu-card" data-category="healthy">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Protein Smoothie</h3>
+                                <span class="price-tag">₹350</span>
+                            </div>
+                            <p>Almonds, banana, dates, peanut butter, chia &amp; flax seeds blended with milk.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-veg">Veg</span></div>
+                    </article>
+
+                    <article class="menu-card" data-category="healthy">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Berry Me Smoothie</h3>
+                                <span class="price-tag">₹350</span>
+                            </div>
+                            <p>Blueberries, raspberries, strawberries, banana, honey &amp; coconut milk with granola.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-veg">Veg</span></div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- 7. Desserts -->
+            <section class="menu-category-block" id="desserts">
+                <h2>Desserts — Pancakes, Waffles &amp; Puddings</h2>
+                <div class="grid-3">
+                    <article class="menu-card" data-category="desserts">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Nutella Banana Choc Pancake</h3>
+                                <span class="price-tag">₹320</span>
+                            </div>
+                            <p>Loaded chocolate pancake layered with fresh banana and Nutella.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-egg">Contains Egg</span></div>
+                    </article>
+
+                    <article class="menu-card" data-category="desserts">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Coffeegram Waffle</h3>
+                                <span class="price-tag">₹290</span>
+                            </div>
+                            <p>Signature crispy waffle finished with rich chocolate drizzle.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-egg">Contains Egg</span></div>
+                    </article>
+
+                    <article class="menu-card" data-category="desserts">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Chocolate Brownie Sizzler</h3>
+                                <span class="price-tag">₹270</span>
+                            </div>
+                            <p>Hot sizzling chocolate brownie poured over with warm chocolate sauce.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-veg">Veg</span></div>
+                    </article>
+
+                    <article class="menu-card" data-category="desserts">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Affogato Trifle</h3>
+                                <span class="price-tag">₹260</span>
+                            </div>
+                            <p>Freshly pulled espresso poured over creamy dessert layers.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-veg">Veg</span></div>
+                    </article>
+
+                    <article class="menu-card" data-category="desserts">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Chia Pudding</h3>
+                                <span class="price-tag">₹220</span>
+                            </div>
+                            <p>Wholesome chia dessert topped with cacao and fresh seasonal fruits.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-veg">Veg</span></div>
+                    </article>
+
+                    <article class="menu-card" data-category="desserts">
+                        <div>
+                            <div class="menu-card-top">
+                                <h3>Dessert Filled Croissant</h3>
+                                <span class="price-tag">₹150</span>
+                            </div>
+                            <p>Flaky golden butter croissant filled with sweet cream.</p>
+                        </div>
+                        <div class="badge-row"><span class="badge badge-veg">Veg</span></div>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <a class="sticky-cta" href="contact.html">Book / Inquire Now</a>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>Coffeegram Café &amp; Bistro</h3>
+                    <p>Janakpuri, New Delhi · <a href="mailto:hello@coffeegram.in">hello@coffeegram.in</a></p>
+                </div>
+                <div>
+                    <h3>Pages</h3>
+                    <ul class="footer-list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Full Menu</a></li>
+                        <li><a href="merchandise.html">Merchandise</a></li>
+                        <li><a href="about.html">About &amp; Space</a></li>
+                        <li><a href="contact.html">Contact &amp; Hours</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Quick Actions</h3>
+                    <ul class="footer-list">
+                        <li><a href="contact.html">Send an Inquiry</a></li>
+                        <li><a href="https://maps.google.com/?q=Janakpuri,New+Delhi" target="_blank" rel="noopener">Directions</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                Coffeegram Redesign — First-Year Web Development Final Project (Modules 1–8).
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

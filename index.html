@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffeegram — Specialty Coffee, Matcha &amp; Bistro | Janakpuri, New Delhi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="project-notice">
+        Student Web Development Assignment Redesign Concept for Coffeegram · <a href="about.html#project-note">Read Project Note</a>
+    </div>
+
+    <header class="site-header" id="site-header">
+        <div class="container navbar">
+            <a class="brand-link" href="index.html">
+                <img class="brand-logo" src="images/logo.png" alt="Coffeegram">
+            </a>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle-btn" type="button" aria-pressed="false">Dark Roast</button>
+                <button class="menu-toggle" id="menu-toggle-btn" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+            </div>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a class="active" href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="merchandise.html">Merchandise</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section (Z-Pattern Visual Landing) -->
+        <section class="hero">
+            <div class="container hero-grid">
+                <div>
+                    <span class="rating-pill">4.9 out of 5 stars · Janakpuri, New Delhi</span>
+                    <h1>Brewed for Focus. Crafted for Hangouts.</h1>
+                    <p class="lead-text">Specialty espresso, ceremonial matcha, pizzas, Chinese bowls, and wholesome salads—one welcoming café in Janakpuri built for deep work and effortless catch-ups.</p>
+
+                    <div class="btn-group">
+                        <a class="btn btn-primary" href="menu.html">Explore Full Menu</a>
+                        <a class="btn btn-outline" href="contact.html">Visit &amp; Inquire</a>
+                    </div>
+
+                    <div class="hero-highlights">
+                        <div class="highlight-item">
+                            <strong>8 Full Categories</strong>
+                            Coffee, Matcha, Continental &amp; More
+                        </div>
+                        <div class="highlight-item">
+                            <strong>Clear Pricing</strong>
+                            Transparent ₹ rates &amp; Major/Minor sizes
+                        </div>
+                        <div class="highlight-item">
+                            <strong>Hours</strong>
+                            [TO REPLACE: Daily Opening Hours]
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-media">
+                    <img class="hero-card-img tall" src="images/cat-beverages.jpg" alt="Specialty latte art served in a ceramic cup on a wooden table at Coffeegram">
+                    <img class="hero-card-img" src="images/cat-matcha.jpg" alt="Freshly whisked ceremonial matcha latte at Coffeegram">
+                    <img class="hero-card-img" src="images/iced-latte.jpg" alt="Chilled iced espresso latte over ice cubes">
+                </div>
+            </div>
+        </section>
+
+        <!-- Two Experiences: Remote Workers & Youth Hangouts -->
+        <section class="section section-tint">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Designed Around How You Visit</span>
+                    <h2>One Space, Two Everyday Rhythms</h2>
+                    <p>Whether you are opening a laptop for a productive afternoon or meeting friends after college, Coffeegram makes finding your order effortless.</p>
+                </div>
+
+                <div class="grid-2">
+                    <article class="card">
+                        <h3>For Working Professionals</h3>
+                        <p>Fuel deep-work blocks with single-origin Pour Over (₹220), Iced V60 (₹220), Ceremonial Matcha (₹275), and balanced Avocado &amp; Super Food Bowls (₹430).</p>
+                        <ul>
+                            <li>Calm café atmosphere for focused sessions ([TO REPLACE: Wi-Fi &amp; plug point details])</li>
+                            <li>Dairy-free Almond, Soy, and Oat milk add-ons available</li>
+                            <li>Light all-day sandwiches, salads, and black coffee refills</li>
+                        </ul>
+                        <a class="card-link" href="menu.html#healthy">View Coffee &amp; Healthy Fuel →</a>
+                    </article>
+
+                    <article class="card">
+                        <h3>For Youth &amp; Weekend Hangouts</h3>
+                        <p>Share stone-baked pizzas, crispy momos, loaded fries, Biscoff shakes, and hot brownie sizzlers without hunting through confusing links.</p>
+                        <ul>
+                            <li>Best-selling Hazelnut Frappe (₹245) &amp; Vietnamese Coffee (₹245)</li>
+                            <li>9-inch &amp; 12-inch FarmOut and Pepperoni Pizzas (₹460–₹650)</li>
+                            <li>Signature Coffeegram Waffles (₹290) &amp; Nutella Pancakes (₹320)</li>
+                        </ul>
+                        <a class="card-link" href="menu.html#bestsellers">See Crowd Favorites →</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Brand Slider -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Signature Atmosphere</span>
+                    <h2>More Than Coffee — It’s a Feeling</h2>
+                </div>
+
+                <div class="slider-box" id="featured-slider">
+                    <article class="slide-item active">
+                        <img class="slide-image" src="images/slide-1.png" alt="Beyond Ordinary, Brewed for You at Coffeegram Café and Bistro">
+                        <div class="slide-meta">
+                            <div>
+                                <h3>Beyond Ordinary, Brewed for You</h3>
+                                <p>Every bean has a story. Discover Hot Coffees, Cold Frappes, and signature Tiramisu Lattes.</p>
+                            </div>
+                            <a class="btn btn-primary" href="menu.html#beverages">Order Beverages</a>
+                        </div>
+                    </article>
+
+                    <article class="slide-item">
+                        <img class="slide-image" src="images/slide-2.png" alt="More Than Coffee, It's a Feeling at Coffeegram">
+                        <div class="slide-meta">
+                            <div>
+                                <h3>Matcha &amp; Mindful Bowls</h3>
+                                <p>From Strawberry &amp; Mango Matcha to Smashed Avocado and Super Food Bowls.</p>
+                            </div>
+                            <a class="btn btn-matcha" href="menu.html#matcha">Explore Matcha</a>
+                        </div>
+                    </article>
+
+                    <article class="slide-item">
+                        <img class="slide-image" src="images/slide-3.png" alt="Brewed to Perfection, Sipped with Love at Coffeegram">
+                        <div class="slide-meta">
+                            <div>
+                                <h3>Artisan Bistro &amp; Ceramic Gear</h3>
+                                <p>Pair your latte with Continental plates or bring Coffeegram ceramics home.</p>
+                            </div>
+                            <a class="btn btn-secondary" href="merchandise.html">View Merch</a>
+                        </div>
+                    </article>
+
+                    <div class="slider-controls">
+                        <button class="slider-btn" id="slider-prev" type="button">← Previous</button>
+                        <div class="slider-dots" id="slider-dots"></div>
+                        <button class="slider-btn" id="slider-next" type="button">Next →</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Explore Our 8 Categories -->
+        <section class="section section-tint" id="categories">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Complete Directory</span>
+                    <h2>Explore Our 8 Categories</h2>
+                    <p>Every category links directly to its verified items and current ₹ pricing—no broken links or hidden pages.</p>
+                </div>
+
+                <div class="grid-4">
+                    <article class="category-card">
+                        <img class="category-thumb" src="images/cat-beverages.jpg" alt="Hot and cold espresso beverages">
+                        <div class="category-body">
+                            <h3>Beverages</h3>
+                            <p>Hot Coffee, Cold Coffee, Black Brews, Teas, Shakes &amp; Mojitos.</p>
+                            <a class="card-link" href="menu.html#beverages">Browse Beverages →</a>
+                        </div>
+                    </article>
+
+                    <article class="category-card">
+                        <img class="category-thumb" src="images/cat-matcha.jpg" alt="Ceremonial green matcha latte">
+                        <div class="category-body">
+                            <h3>Matcha</h3>
+                            <p>Strawberry, Mango, Iced &amp; Hot Matcha with plant-milk options.</p>
+                            <a class="card-link" href="menu.html#matcha">Browse Matcha →</a>
+                        </div>
+                    </article>
+
+                    <article class="category-card">
+                        <img class="category-thumb" src="images/cat-continental.jpg" alt="Continental pasta, pizzas, and burgers">
+                        <div class="category-body">
+                            <h3>Food Continental</h3>
+                            <p>Handmade Pizzas, Pastas, Burgers, Wraps, Croissants &amp; Fries.</p>
+                            <a class="card-link" href="menu.html#continental">Browse Continental →</a>
+                        </div>
+                    </article>
+
+                    <article class="category-card">
+                        <img class="category-thumb" src="images/cat-chinese.jpg" alt="Chinese noodles, momos, and chilli dishes">
+                        <div class="category-body">
+                            <h3>Chinese Cuisine</h3>
+                            <p>Hakka Noodles, Fried Rice, Steamed/Crunchy Momos &amp; Chilli Plates.</p>
+                            <a class="card-link" href="menu.html#chinese">Browse Chinese →</a>
+                        </div>
+                    </article>
+
+                    <article class="category-card">
+                        <img class="category-thumb" src="images/cat-bestsellers.png" alt="Coffeegram customer best sellers">
+                        <div class="category-body">
+                            <h3>Best Sellers</h3>
+                            <p>Top crowd picks including Hazelnut Frappe, Vietnamese &amp; Penne.</p>
+                            <a class="card-link" href="menu.html#bestsellers">View Best Sellers →</a>
+                        </div>
+                    </article>
+
+                    <article class="category-card">
+                        <img class="category-thumb" src="images/cat-desserts.jpg" alt="Stacked pancakes with berries and syrup">
+                        <div class="category-body">
+                            <h3>Desserts</h3>
+                            <p>Nutella Pancakes, Waffles, Brownie Sizzlers &amp; Affogato Trifle.</p>
+                            <a class="card-link" href="menu.html#desserts">Browse Desserts →</a>
+                        </div>
+                    </article>
+
+                    <article class="category-card">
+                        <img class="category-thumb" src="images/penne-pasta.jpg" alt="Healthy Penne Pesto, salads, and fresh bowls">
+                        <div class="category-body">
+                            <h3>Healthy Options</h3>
+                            <p>Penne Pesto, Protein Smoothies, Detox Juices &amp; Avocado Bowls.</p>
+                            <a class="card-link" href="menu.html#healthy">Browse Healthy →</a>
+                        </div>
+                    </article>
+
+                    <article class="category-card">
+                        <img class="category-thumb" src="images/cat-merch.jpg" alt="Coffeegram ceramic cups and handcrafted tableware">
+                        <div class="category-body">
+                            <h3>Merchandise</h3>
+                            <p>Ceramic Tea Sets, Espresso Cups, Wooden Coasters &amp; Bowls.</p>
+                            <a class="card-link" href="merchandise.html">Shop Merchandise →</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Storefront Showcase & Café Gallery -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Step Inside Coffeegram</span>
+                    <h2>Our Janakpuri Storefront &amp; Kitchen Gallery</h2>
+                </div>
+
+                <div class="storefront-box">
+                    <img src="images/hero-cafe.png" alt="Illustrated storefront of Coffeegram Café in Janakpuri, New Delhi">
+                    <div class="storefront-caption">
+                        <div>
+                            <h3>Coffeegram Café &amp; Bistro — Janakpuri, New Delhi</h3>
+                            <p>Exact street address: [TO REPLACE: Full Shop/Plot Address, Janakpuri]</p>
+                        </div>
+                        <a class="btn btn-primary" href="https://maps.google.com/?q=Janakpuri,New+Delhi" target="_blank" rel="noopener">Open Google Maps</a>
+                    </div>
+                </div>
+
+                <div class="grid-3">
+                    <img class="gallery-img" src="images/farm-out-pizza.jpg" alt="FarmOut Pizza topped with caramelized onions, mushrooms, and mozzarella">
+                    <img class="gallery-img" src="images/berries-pancake.jpg" alt="Cream and Berries Pancake layered with fresh berries">
+                    <img class="gallery-img" src="images/affogato.jpg" alt="Affogato Trifle with fresh espresso poured over cream">
+                </div>
+            </div>
+        </section>
+
+        <!-- Customer Reviews -->
+        <section class="section section-tint">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Community Love</span>
+                    <h2>Rated 4.9 out of 5 Overall Stars</h2>
+                    <p>Verified customer review quotes from Coffeegram visitors (placeholder slots below ready for real customer testimonials).</p>
+                </div>
+
+                <div class="grid-3">
+                    <article class="review-card">
+                        <p class="review-stars">★★★★★ 5.0 / 5</p>
+                        <p>"[TO REPLACE: Real testimonial from a working professional visiting Coffeegram Janakpuri.]"</p>
+                        <p><strong>— [TO REPLACE: Guest Name]</strong></p>
+                    </article>
+
+                    <article class="review-card">
+                        <p class="review-stars">★★★★★ 5.0 / 5</p>
+                        <p>"[TO REPLACE: Real testimonial about Coffeegram's Hazelnut Frappe, Matcha, or Pizza.]"</p>
+                        <p><strong>— [TO REPLACE: Guest Name]</strong></p>
+                    </article>
+
+                    <article class="review-card">
+                        <p class="review-stars">★★★★★ 4.9 / 5</p>
+                        <p>"[TO REPLACE: Real testimonial about the hangout atmosphere and service.]"</p>
+                        <p><strong>— [TO REPLACE: Guest Name]</strong></p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <a class="sticky-cta" href="contact.html">Book / Inquire Now</a>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>Coffeegram Café &amp; Bistro</h3>
+                    <p>Specialty coffee, matcha, continental plates, Chinese cuisine, healthy bowls, and artisan merchandise in Janakpuri, New Delhi.</p>
+                    <p>Email: <a href="mailto:hello@coffeegram.in">hello@coffeegram.in</a><br>
+                    Phone / WhatsApp: [TO REPLACE: Verified Phone Number]</p>
+                </div>
+
+                <div>
+                    <h3>Quick Links</h3>
+                    <ul class="footer-list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Full Menu</a></li>
+                        <li><a href="merchandise.html">Merchandise</a></li>
+                        <li><a href="about.html">About &amp; Space</a></li>
+                        <li><a href="contact.html">Contact &amp; Hours</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>Visit &amp; Social</h3>
+                    <ul class="footer-list">
+                        <li>Janakpuri, New Delhi ([TO REPLACE])</li>
+                        <li>Hours: [TO REPLACE]</li>
+                        <li><a href="https://maps.google.com/?q=Janakpuri,New+Delhi" target="_blank" rel="noopener">Google Maps</a></li>
+                        <li>Instagram: [TO REPLACE: @handle]</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                Coffeegram Redesign — First-Year Web Development Final Project (Modules 1–8).
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact &amp; Hours — Coffeegram Café | Janakpuri, New Delhi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header" id="site-header">
+        <div class="container navbar">
+            <a class="brand-link" href="index.html">
+                <img class="brand-logo" src="images/logo.png" alt="Coffeegram">
+            </a>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle-btn" type="button" aria-pressed="false">Dark Roast</button>
+                <button class="menu-toggle" id="menu-toggle-btn" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+            </div>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="merchandise.html">Merchandise</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a class="active" href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Visit, Call or Send an Inquiry</span>
+                    <h1>Contact Coffeegram</h1>
+                    <p class="lead-text">Need a quiet work table, planning a group hangout, or ordering Coffeegram ceramic merchandise? Reach out directly below.</p>
+                </div>
+
+                <div class="grid-2">
+                    <!-- Direct Details & Opening Hours -->
+                    <div>
+                        <div class="card">
+                            <h2>Café Details</h2>
+                            <ul>
+                                <li><strong>Location:</strong> Janakpuri, New Delhi — [TO REPLACE: Exact Shop / Plot Address]</li>
+                                <li><strong>Email:</strong> <a href="mailto:hello@coffeegram.in">hello@coffeegram.in</a></li>
+                                <li><strong>Phone:</strong> [TO REPLACE: Verified Café Phone Number]</li>
+                                <li><strong>WhatsApp:</strong> [TO REPLACE: https://wa.me/91XXXXXXXXXX]</li>
+                                <li><strong>Instagram:</strong> [TO REPLACE: @coffeegram_handle]</li>
+                            </ul>
+
+                            <div class="btn-group">
+                                <a class="btn btn-primary" href="https://maps.google.com/?q=Janakpuri,New+Delhi" target="_blank" rel="noopener">Open Google Maps</a>
+                                <a class="btn btn-matcha" href="mailto:hello@coffeegram.in">Email Directly</a>
+                            </div>
+                        </div>
+
+                        <div class="section-header">
+                            <h2>Opening Hours</h2>
+                        </div>
+
+                        <div class="table-wrap">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Day</th>
+                                        <th>Opening Hours</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Monday – Friday</td>
+                                        <td>[TO REPLACE: e.g. 9:00 AM – 10:30 PM]</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Saturday – Sunday</td>
+                                        <td>[TO REPLACE: e.g. 9:00 AM – 11:00 PM]</td>
+                                    </tr>
+                                </tbody>
+                                <tfoot>
+                                    <tr>
+                                        <td colspan="2">Public holidays: [TO REPLACE: Holiday Timings]</td>
+                                    </tr>
+                                </tfoot>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Syllabus-Compliant Inquiry Form -->
+                    <div class="form-card">
+                        <h2>Send an Inquiry</h2>
+                        <p>Fill out your details, click <strong>Check Inquiry</strong> to preview and verify, then click <strong>Send via Email</strong>.</p>
+
+                        <form id="contact-form" action="mailto:hello@coffeegram.in" method="post">
+                            <div class="form-group">
+                                <label class="form-label" for="visitor-name">Full Name *</label>
+                                <input class="form-input" id="visitor-name" name="name" type="text" required minlength="2" maxlength="60" placeholder="Enter your full name">
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="visitor-email">Email Address *</label>
+                                <input class="form-input" id="visitor-email" name="email" type="email" required maxlength="80" placeholder="you@example.com">
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="guest-count">Number of Guests / Merch Items</label>
+                                <input class="form-input" id="guest-count" name="guest_count" type="number" min="1" max="50" placeholder="e.g. 2">
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label">Inquiry Type *</label>
+                                <div class="radio-group">
+                                    <label class="radio-pill">
+                                        <input type="radio" name="inquiry_type" value="Work Desk / Table" checked> Work Desk / Table
+                                    </label>
+                                    <label class="radio-pill">
+                                        <input type="radio" name="inquiry_type" value="Group Hangout"> Group Hangout
+                                    </label>
+                                    <label class="radio-pill">
+                                        <input type="radio" name="inquiry_type" value="Merchandise Order"> Merchandise Order
+                                    </label>
+                                    <label class="radio-pill">
+                                        <input type="radio" name="inquiry_type" value="General Feedback"> General Feedback
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="visitor-message">Your Message *</label>
+                                <input class="form-input" id="visitor-message" name="message" type="text" required minlength="10" maxlength="250" placeholder="Preferred time, dish questions, or ceramic item name">
+                            </div>
+
+                            <div class="form-group">
+                                <label class="check-row">
+                                    <input id="visitor-consent" type="checkbox" name="consent" value="yes" required>
+                                    <span>I confirm my details are accurate for Coffeegram to reply.</span>
+                                </label>
+                            </div>
+
+                            <div class="btn-group">
+                                <button class="btn btn-secondary" id="check-form-btn" type="button">Check Inquiry</button>
+                                <button class="btn btn-primary" type="submit">Send via Email</button>
+                            </div>
+                        </form>
+
+                        <div class="form-feedback hidden" id="form-feedback"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>Coffeegram Café &amp; Bistro</h3>
+                    <p>Janakpuri, New Delhi · <a href="mailto:hello@coffeegram.in">hello@coffeegram.in</a></p>
+                </div>
+                <div>
+                    <h3>Pages</h3>
+                    <ul class="footer-list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Full Menu</a></li>
+                        <li><a href="merchandise.html">Merchandise</a></li>
+                        <li><a href="about.html">About &amp; Space</a></li>
+                        <li><a href="contact.html">Contact &amp; Hours</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Visit &amp; Social</h3>
+                    <ul class="footer-list">
+                        <li>Phone: [TO REPLACE]</li>
+                        <li>Instagram: [TO REPLACE]</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                Coffeegram Redesign — First-Year Web Development Final Project (Modules 1–8).
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
